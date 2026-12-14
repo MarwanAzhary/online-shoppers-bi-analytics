@@ -1,17 +1,17 @@
-# Online Shoppers BI & Analytics Project
+# Online Shoppers Purchase Intention — BI & Analytics
 
-A business intelligence / data analytics project based on the Online Shoppers Intention dataset. The project covers data preparation, SQL-based dimensional modeling, and analysis/ML exploration.
+A business intelligence and data analytics project built on the Online Shoppers Intention dataset. The project covers data preparation, dimensional modeling (data warehouse), SQL ETL/validation, and exploratory/ML analysis.
 
-## Contents
-- `(DS)online_shoppers_intention(edited).csv` / `Joined_Shoppers.csv` — dataset files
-- `Dim&Fact&Schema_Bassem&Shahd.sql` — dimension/fact schema (data warehouse model)
-- `Fact_Load_Marwan.sql` / `Validation_Marwan.sql` / `SQLQuery1.sql` — ETL/load/validation SQL scripts
-- `shoppers_ml.ipynb` — ML/analysis notebook
-- `OnlineShoppersIntention.slnx` — solution/project file
-- Supporting diagrams/assets (`ERD_OnlineShoppersIntention.drawio`, screenshots/backup)
+## What's included
+- **Dataset:** `OnlineShoppersIntention/(DS)online_shoppers_intention(edited).csv`, `Joined_Shoppers.csv`
+- **Data warehouse schema:** `schema_dimensions_facts.sql` (dimension & fact tables)
+- **SQL ETL & validation:** `fact_load.sql`, `validation.sql`, `SQLQuery1.sql`
+- **ML/analysis notebook:** `shoppers_ml.ipynb`
+- **Dashboard/model assets:** `OnlineShoppersIntention/dashboard/` (Power BI model/report files)
+- **Supporting assets:** ERD (`ERD_OnlineShoppersIntention.drawio`), screenshots/backup
 
-## What it demonstrates
-- Data cleaning/preparation for analytics
-- Star-schema style modeling (dimensions & fact table)
-- SQL ETL/loading and validation
-- Exploratory analysis / ML notebook on shopper purchase intention
+## Highlights
+- Data cleaning and preparation for analytics
+- Star-schema style dimensional model (dimensions + fact table)
+- SQL loading and validation scripts
+- Exploratory analysis / ML notebook for purchase-intention prediction
