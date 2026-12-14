@@ -1,0 +1,141 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ERD" id="erd-old">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="vis" value="Dim_VISITOR" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="280" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="vis1" value="visitor_id : INT   [PK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;" vertex="1" parent="vis">
+          <mxGeometry y="30" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="vis2" value="visitor_type : VARCHAR(50)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="vis">
+          <mxGeometry y="52" width="280" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dev" value="Dim_DEVICE" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="200" width="280" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="dev1" value="device_id : INT   [PK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;" vertex="1" parent="dev">
+          <mxGeometry y="30" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dev2" value="operating_systems : INT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="dev">
+          <mxGeometry y="52" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dev3" value="browser : INT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="dev">
+          <mxGeometry y="74" width="280" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="geo" value="Dim_GEOGRAPHY" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="360" width="280" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="geo1" value="geography_id : INT   [PK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;" vertex="1" parent="geo">
+          <mxGeometry y="30" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="geo2" value="region : INT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="geo">
+          <mxGeometry y="52" width="280" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tra" value="Dim_TRAFFIC" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="60" width="280" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="tra1" value="traffic_id : INT   [PK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;" vertex="1" parent="tra">
+          <mxGeometry y="30" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="tra2" value="traffic_type : INT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="tra">
+          <mxGeometry y="52" width="280" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ctx" value="Dim_VISIT_CONTEXT" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="200" width="280" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx1" value="context_id : INT   [PK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;" vertex="1" parent="ctx">
+          <mxGeometry y="30" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx2" value="month : VARCHAR(20)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="ctx">
+          <mxGeometry y="52" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx3" value="weekend : TINYINT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="ctx">
+          <mxGeometry y="74" width="280" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ctx4" value="special_day : DECIMAL(5,2)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="ctx">
+          <mxGeometry y="96" width="280" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="fact" value="FACT_ONLINE_SHOPPER" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="470" y="40" width="420" height="426" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" value="Fact_ID : BIGINT   [PK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=1;" vertex="1" parent="fact">
+          <mxGeometry y="30" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="Administrative : INT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="52" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" value="Administrative_Duration : DECIMAL(18,4)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="74" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" value="Informational : INT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="96" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" value="Informational_Duration : DECIMAL(18,4)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="118" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" value="ProductRelated : INT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="140" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" value="ProductRelated_Duration : DECIMAL(18,4)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="162" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f8" value="BounceRates : DECIMAL(18,6)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="184" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f9" value="ExitRates : DECIMAL(18,6)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="206" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f10" value="PageValues : DECIMAL(18,4)" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="228" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f11" value="Revenue : BIT" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="250" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f12" value="visitor_id : INT   [FK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="272" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f13" value="device_id : INT   [FK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="294" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f14" value="geography_id : INT   [FK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="316" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f15" value="traffic_id : INT   [FK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="338" width="420" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="f16" value="context_id : INT   [FK]" style="text;strokeColor=none;fillColor=#FFFFFF;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;" vertex="1" parent="fact">
+          <mxGeometry y="360" width="420" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" edge="1" parent="1" source="vis" target="fact" value="1:N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeWidth=2;strokeColor=#000000;fontColor=#000000;fontSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="dev" target="fact" value="1:N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeWidth=2;strokeColor=#000000;fontColor=#000000;fontSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="geo" target="fact" value="1:N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeWidth=2;strokeColor=#000000;fontColor=#000000;fontSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="tra" target="fact" value="1:N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeWidth=2;strokeColor=#000000;fontColor=#000000;fontSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="ctx" target="fact" value="1:N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;strokeWidth=2;strokeColor=#000000;fontColor=#000000;fontSize=12;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="title" value="ERD - Online Shoppers Intention (Old Schema / Star Schema)" style="text;html=0;align=center;fontSize=16;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="350" y="5" width="700" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

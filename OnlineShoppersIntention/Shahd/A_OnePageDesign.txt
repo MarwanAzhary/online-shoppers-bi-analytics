@@ -1,0 +1,21 @@
+Database Design — OnlineShoppersIntention
+
+Grain:
+One row in FACT_ONLINE_SHOPPER represents one visitor session. This grain was chosen because the business problem analyzes session behavior and whether a session ended in purchase (Revenue).
+
+Schema:
+We used a star schema in SQL Server. The fact table stores session measures and foreign keys. The dimension tables store descriptive attributes used for filtering and grouping.
+
+Tables:
+- Dim_VISITOR(visitor_id PK, visitor_type): visitor type (New, Returning, Other).
+- Dim_DEVICE(device_id PK, operating_systems, browser): anonymous technology codes.
+- Dim_GEOGRAPHY(geography_id PK, region): anonymous region code.
+- Dim_TRAFFIC(traffic_id PK, traffic_type): traffic source code.
+- Dim_VISIT_CONTEXT(context_id PK, month, weekend, special_day): visit timing/context.
+- FACT_ONLINE_SHOPPER(Fact_ID PK, Administrative, Administrative_Duration, Informational, Informational_Duration, ProductRelated, ProductRelated_Duration, BounceRates, ExitRates, PageValues, Revenue, visitor_id FK, device_id FK, geography_id FK, traffic_id FK, context_id FK).
+
+Keys and relationships:
+Each dimension uses a surrogate key (ID). The fact table stores these IDs as foreign keys. This keeps the fact table compact and makes joins simple. All relationships are one-to-many from dimension to fact.
+
+Notes:
+OS/Browser/Region/Traffic are anonymous numeric codes from the dataset; we did not invent names. Revenue is BIT (1 = purchase, 0 = no purchase).
